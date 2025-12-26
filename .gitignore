@@ -1,0 +1,6 @@
+*/.idea/
+
+*.onnx
+*.onnx.data
+
+*tokenizer.json

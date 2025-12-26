@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Private LLM</string>
+    <string name="prompt_input_label">Message</string>
+    <string name="send_button_description">Send</string>
+</resources>
